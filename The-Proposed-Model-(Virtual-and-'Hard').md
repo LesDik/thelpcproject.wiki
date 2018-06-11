@@ -1,12 +1,12 @@
 # 'Hard' Model
-'1' Persistence Layer                
+'1' Persistence Layer  (Done in Hardware with a multi-RAM-core and multi-CPU-core architecture)               
 *           1       -- > MU      (CU)          --> ALU_1
 *           2       -- > MU      (CU)          --> ALU_2
 *           . 
 *           .
 *           n       -- > MU      (CU)          --> ALU_n
   
-# 'Virtual' Model (Done in Software w/th GPUs)
+# 'Virtual' Model (Done in Software w/th GPUs and 'elastic' secondary storage systems)
 'n' Persistence Layers            
 *           1   (virtualised RAM_unit_01)  (CU) --> ALU_1
 *           2   (virtualised RAM_unit_02)  (CU) --> ALU_2
