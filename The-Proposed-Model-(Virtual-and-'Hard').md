@@ -1,19 +1,19 @@
 # 'Hard' Model
-* Persistence Layer                CU
-*           1       -- > MU                --> ALU_1
-*           2       -- > MU                --> ALU_2
+'1' Persistence Layer                
+*           1       -- > MU      (CU)          --> ALU_1
+*           2       -- > MU      (CU)          --> ALU_2
 *           . 
 *           .
-*           n       -- > MU                --> ALU_n
+*           n       -- > MU      (CU)          --> ALU_n
   
 # 'Virtual Model (Done in Software w/th GPUs)
-* Persistence Layers            CU
-*           1   (virtualised RAM_unit_01)   --> ALU_1
-*           2   (virtualised RAM_unit_02)   --> ALU_2
-*               (virtualised RAM_unit_..)   --> ALU_3
+'n' Persistence Layers            
+*           1   (virtualised RAM_unit_01)  (CU) --> ALU_1
+*           2   (virtualised RAM_unit_02)  (CU) --> ALU_2
+*               (real RAM_unit_..)         (CU) --> ALU_3
 *           . 
 *           .
-*           n   (virtualised RAM_unit_0n)   --> ALU_n
+*           n   (virtualised RAM_unit_0n)  (CU) --> ALU_n
 
 # STM
 
