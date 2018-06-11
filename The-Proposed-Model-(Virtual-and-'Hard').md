@@ -6,14 +6,14 @@
 *           .
 *           n       -- > MU      (CU)          --> ALU_n
   
-# 'Virtual Model (Done in Software w/th GPUs)
+# 'Virtual' Model (Done in Software w/th GPUs)
 'n' Persistence Layers            
 *           1   (virtualised RAM_unit_01)  (CU) --> ALU_1
 *           2   (virtualised RAM_unit_02)  (CU) --> ALU_2
-*               (real RAM_unit_..)         (CU) --> ALU_3
+*               (real RAM_unit_...)        (CU) --> ALU_3
 *           . 
 *           .
-*           n   (virtualised RAM_unit_0n)  (CU) --> ALU_n
+*           n   (virtualised RAM_unit_n)  (CU) --> ALU_n
 
 # STM
 
