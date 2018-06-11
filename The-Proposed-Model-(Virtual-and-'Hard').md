@@ -6,8 +6,8 @@
 *           .
 *           n       -- > MU      (CU)          --> ALU_n
   
-# 'Virtual' Model (Done in Software w/th GPUs and 'elastic' secondary storage systems)
-'n' Persistence Layers            
+# 'Virtual' Model 
+'n' Persistence Layers (Done in Software w/th GPUs and 'elastic' secondary storage systems)           
 *           1   (virtualised RAM_unit_01)  (CU) --> ALU_1
 *           2   (virtualised RAM_unit_02)  (CU) --> ALU_2
 *               (real RAM_unit_...)        (CU) --> ALU_3
