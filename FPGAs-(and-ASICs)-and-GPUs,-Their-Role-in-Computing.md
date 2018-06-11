@@ -16,7 +16,7 @@ Our 'general-purpose' computers cannot:
 * A way to develop run and render 'processing-intensive' applications at decent speeds
 * A way to be both 'special-purpose' and 'general-purpose'
 
-#What GPUs Cannot Do
+# What GPUs Cannot Do
 * Be used for extremely high performance applications e.g. Crypto Mining
 
 # My Proposed Solution
