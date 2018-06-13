@@ -15,10 +15,15 @@
 *           .
 *           n   (virtualised RAM_unit_n)  (CU) --> ALU_n
 
+# The Third Way (Some intermediary issues)
+## How About A CPU 
+
+
 # STM
 
-The extensive use of 'STM' for 'memory'-intensive instructions is required to for these above models to work.
+The extensive use of 'STM' for 'memory'-intensive instructions is required for these above models to work.
 
-In other words, we would not only need a 'functional-style' type of programming language to make this work, we would more accurately need an 'expressive' and 'declarative' type of 'object-agnostic' type of language to make this a reality. APL, FL and Clojure are one of the very few languages that can truly achieve this.                        
+In other words, we would not only need a 'functional-style' type of programming language to make this work, we would more accurately need an 'expressive' and 'declarative' type of 'object-agnostic' type of language to make this a reality. APL, FL and Clojure are one of the very few languages that can truly achieve this.   
+                     
 
 
