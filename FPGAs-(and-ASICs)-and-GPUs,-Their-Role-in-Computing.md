@@ -2,7 +2,7 @@
 Our 'general-purpose' computers cannot:
 * Run 'multiple' processes at exactly the same time without causing a few headaches for a programmer
 * Run 'special-use' applications at extremely high speeds without 'suffocating' other 'processes' in our computers
-* Be simultaneously be 'special-purpose' and 'general-purpose'
+* Be simultaneously 'special-purpose' and 'general-purpose'
 
 # What FPGAs/ASICs Offer
 * A way to develop a special-purpose 'computer' that is extremely efficient (in terms of resource usage)
