@@ -16,8 +16,9 @@
 *           n   (virtualised RAM_unit_n)  (CU) --> ALU_n
 
 # The Third Way (Some intermediary issues)
-## How About A Single CPU 
+## How About A Single CPU architecture?
 
+## How About A Monolithic SoC?
 
 # STM
 
